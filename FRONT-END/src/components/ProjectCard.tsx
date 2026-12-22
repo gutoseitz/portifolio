@@ -14,15 +14,29 @@ const ProjectCard = ({ project }: { project: Project }) => {
         <p className="text-muted font-mono text-sm">
           {project.technologies.join(", ")}
         </p>
-        {project.repository && (
-          <a
-            href={project.repository}
-            target="_blank"
-            rel="noreferrer"
-            className="text-accent font-bold underline underline-offset-4"
-          >
-            Ver código no GitHub
-          </a>
+        {(project.website || project.repository) && (
+          <div className="flex flex-wrap gap-x-6 gap-y-3">
+            {project.website && (
+              <a
+                href={project.website}
+                target="_blank"
+                rel="noreferrer"
+                className="text-accent font-bold underline underline-offset-4"
+              >
+                Ver site
+              </a>
+            )}
+            {project.repository && (
+              <a
+                href={project.repository}
+                target="_blank"
+                rel="noreferrer"
+                className="text-accent font-bold underline underline-offset-4"
+              >
+                Ver código no GitHub
+              </a>
+            )}
+          </div>
         )}
       </div>
     </article>
