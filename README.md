@@ -2,6 +2,8 @@
 
 Meu portfólio pessoal, feito com React, TypeScript, Vite e Tailwind CSS.
 
+Site: https://gutoseitz.github.io/portifolio/
+
 ## Como rodar
 
 ```
