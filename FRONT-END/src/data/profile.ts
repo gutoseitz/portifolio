@@ -32,6 +32,15 @@ export const technologies = [
 
 export const projects: Project[] = [
   {
+    name: "ConradWorld",
+    description:
+      "Jogo 3D de sobrevivência e construção que roda no navegador e pode ser instalado no celular. Tem missões, casas para montar, criaturas para capturar e uma ilha inteira para explorar.",
+    technologies: ["JavaScript", "Three.js", "PWA"],
+    website: "https://gutoseitz.github.io/conradworld/",
+    repository: "https://github.com/gutoseitz/conradworld",
+    image: "/conradworld.jpg",
+  },
+  {
     name: "SantaCifra",
     description:
       "Site de cifras de músicas católicas, com troca de tom, desenho dos acordes, rolagem automática e calendário da liturgia diária do Brasil.",
