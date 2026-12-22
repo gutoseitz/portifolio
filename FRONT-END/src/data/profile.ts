@@ -11,7 +11,7 @@ export const profile = {
   name: "João Augusto Seitz",
   headline: "Desenvolvo aplicações web com React, TypeScript e Node.js.",
   location: "Dourados - MS",
-  photo: "/profile.webp",
+  photo: `${import.meta.env.BASE_URL}profile.webp`,
   aboutTitle: "Da ideia ao código, da interface ao servidor.",
   about: [
     "Sou desenvolvedor web e transformo ideias em aplicações rápidas, claras e fáceis de usar. Trabalho com React e TypeScript na interface e com Node.js no servidor, sempre com código organizado e pronto para crescer.",
@@ -38,7 +38,7 @@ export const projects: Project[] = [
     technologies: ["JavaScript", "Three.js", "PWA"],
     website: "https://gutoseitz.github.io/conradworld/",
     repository: "https://github.com/gutoseitz/conradworld",
-    image: "/conradworld.jpg",
+    image: `${import.meta.env.BASE_URL}conradworld.jpg`,
   },
   {
     name: "SantaCifra",
@@ -47,14 +47,14 @@ export const projects: Project[] = [
     technologies: ["React", "TypeScript", "Tailwind CSS", "React Router"],
     website: "https://gutoseitz.github.io/santa-cifra/",
     repository: "https://github.com/gutoseitz/santa-cifra",
-    image: "/santa-cifra.svg",
+    image: `${import.meta.env.BASE_URL}santa-cifra.svg`,
   },
   {
     name: "Casa do Hamburguer",
     description:
       "Front-end de uma hamburgueria, com páginas de login e cadastro. Em desenvolvimento.",
     technologies: ["React", "TypeScript", "Tailwind CSS"],
-    image: "/casa-do-hamburguer.png",
+    image: `${import.meta.env.BASE_URL}casa-do-hamburguer.png`,
   },
 ];
 
