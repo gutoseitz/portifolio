@@ -14,14 +14,16 @@ const ProjectCard = ({ project }: { project: Project }) => {
         <p className="text-muted font-mono text-sm">
           {project.technologies.join(", ")}
         </p>
-        <a
-          href={project.repository}
-          target="_blank"
-          rel="noreferrer"
-          className="text-accent font-bold underline underline-offset-4"
-        >
-          Ver código no GitHub
-        </a>
+        {project.repository && (
+          <a
+            href={project.repository}
+            target="_blank"
+            rel="noreferrer"
+            className="text-accent font-bold underline underline-offset-4"
+          >
+            Ver código no GitHub
+          </a>
+        )}
       </div>
     </article>
   );
