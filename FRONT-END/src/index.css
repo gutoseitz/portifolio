@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400..700&family=Sen:wght@400..800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Sen", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-night: #060b17;
+  --color-panel: #0c1426;
+  --color-line: #1d2b4a;
+  --color-ink: #e4ebf7;
+  --color-muted: #9aa9c4;
+  --color-accent: #4fd1ff;
+}
+
+body {
+  background-color: var(--color-night);
+  color: var(--color-ink);
+  color-scheme: dark;
+}
