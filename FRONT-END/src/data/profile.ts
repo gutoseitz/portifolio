@@ -2,6 +2,7 @@ export type Project = {
   name: string;
   description: string;
   technologies: string[];
+  website?: string;
   repository?: string;
   image?: string;
 };
@@ -35,6 +36,7 @@ export const projects: Project[] = [
     description:
       "Site de cifras de músicas católicas, com troca de tom, desenho dos acordes, rolagem automática e calendário da liturgia diária do Brasil.",
     technologies: ["React", "TypeScript", "Tailwind CSS", "React Router"],
+    website: "https://gutoseitz.github.io/santa-cifra/",
     repository: "https://github.com/gutoseitz/santa-cifra",
     image: "/santa-cifra.svg",
   },
