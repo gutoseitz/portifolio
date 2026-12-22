@@ -2,7 +2,7 @@ export type Project = {
   name: string;
   description: string;
   technologies: string[];
-  repository: string;
+  repository?: string;
   image?: string;
 };
 
@@ -31,11 +31,18 @@ export const technologies = [
 
 export const projects: Project[] = [
   {
+    name: "SantaCifra",
+    description:
+      "Site de cifras de músicas católicas, com troca de tom, desenho dos acordes, rolagem automática e calendário da liturgia diária do Brasil.",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "React Router"],
+    repository: "https://github.com/gutoseitz/santa-cifra",
+    image: "/santa-cifra.svg",
+  },
+  {
     name: "Casa do Hamburguer",
     description:
       "Front-end de uma hamburgueria, com páginas de login e cadastro. Em desenvolvimento.",
     technologies: ["React", "TypeScript", "Tailwind CSS"],
-    repository: "https://github.com/gutoseitz/casa-do-hamburguer",
     image: "/casa-do-hamburguer.png",
   },
 ];
