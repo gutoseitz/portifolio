@@ -36,7 +36,7 @@ const Projects = () => {
             key={project.slug}
             data-reveal
             className={
-              shown.length === 1 || index === 2
+              shown.length % 2 === 1 && index === shown.length - 1
                 ? "md:col-span-6"
                 : "md:col-span-3"
             }
