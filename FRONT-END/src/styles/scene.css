@@ -1,0 +1,88 @@
+/* As três camadas em 3D: abertura e "Sobre mim". */
+.glow {
+  background: radial-gradient(closest-side, #2563eb59, transparent);
+}
+
+.layers {
+  position: relative;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--tilt-x, 58deg)) rotateZ(var(--tilt-z, -42deg));
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  border: 1px solid color-mix(in srgb, var(--color-accent) 40%, transparent);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--color-panel) 84%, transparent);
+  transition:
+    border-color 0.25s,
+    background-color 0.25s;
+}
+
+.layer-active {
+  border-color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-raised) 92%, transparent);
+}
+
+.layer-top {
+  transform: translateZ(150px);
+}
+
+.layer-bottom {
+  transform: translateZ(-150px);
+}
+
+.packet {
+  position: absolute;
+  top: 226px;
+  left: 226px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 26px 6px
+    color-mix(in srgb, var(--color-accent) 60%, transparent);
+  opacity: 0;
+}
+
+.portrait {
+  filter: saturate(0.9);
+  mask-image: linear-gradient(#000 70%, transparent 95%);
+}
+
+/* A resposta do terminal aparece como se fosse digitada. */
+.typed {
+  animation: typed 0.45s steps(28) backwards;
+}
+
+@keyframes typed {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+
+.modal {
+  animation: modal 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.modal::backdrop {
+  background: #04060bcc;
+  backdrop-filter: blur(6px);
+}
+
+@keyframes modal {
+  from {
+    opacity: 0;
+    transform: perspective(1200px) translateY(40px) rotateX(-6deg);
+  }
+}
+
+@media (max-width: 1023px) {
+  .layers {
+    zoom: 0.78;
+  }
+}

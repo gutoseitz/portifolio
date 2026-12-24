@@ -5,12 +5,45 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfólio de João Augusto Seitz: projetos web com React, TypeScript e Node.js." />
-  <title>João Augusto Seitz | Portfólio</title>
+  <title>João Augusto Seitz | Full Stack Developer</title>
+  <meta name="description"
+    content="Portfólio de João Augusto Seitz, Full Stack Developer em Dourados - MS. Aplicações web com React, TypeScript, Node.js e PostgreSQL." />
+  <link rel="canonical" href="https://gutoseitz.github.io/portifolio/" />
+  <meta name="theme-color" content="#080b12" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://gutoseitz.github.io/portifolio/" />
+  <meta property="og:title" content="João Augusto Seitz | Full Stack Developer" />
+  <meta property="og:description" content="Aplicações web completas, da interface ao servidor." />
+  <meta property="og:image" content="https://gutoseitz.github.io/portifolio/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="João Augusto Seitz, Full Stack Developer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "João Augusto Seitz",
+      "jobTitle": "Full Stack Developer",
+      "url": "https://gutoseitz.github.io/portifolio/",
+      "sameAs": [
+        "https://github.com/gutoseitz",
+        "https://www.linkedin.com/in/jo%C3%A3o-augusto-seitz-ba3116183/"
+      ]
+    }
+  </script>
+  <script>
+    // Antes de desenhar a página, para o tema claro não piscar escuro.
+    try {
+      if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light";
+    } catch { }
+  </script>
 </head>
 
 <body>
   <div id="root"></div>
+  <noscript>Ative o JavaScript para ver o portfólio de João Augusto Seitz.</noscript>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 

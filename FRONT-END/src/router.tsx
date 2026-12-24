@@ -1,20 +1,11 @@
 import { createBrowserRouter } from "react-router";
-import Contact from "./pages/Contact";
 import Home from "./pages/Home";
-import Projects from "./pages/Projects";
 
+// Uma página só: os endereços escolhem a seção ou o projeto aberto.
 export const router = createBrowserRouter(
   [
     {
-      path: "/projects",
-      element: <Projects />,
-    },
-    {
-      path: "/contact",
-      element: <Contact />,
-    },
-    {
-      path: "/",
+      path: "/*",
       element: <Home />,
     },
   ],

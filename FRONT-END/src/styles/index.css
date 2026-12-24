@@ -1,0 +1,73 @@
+@import "@fontsource-variable/sen";
+@import "@fontsource-variable/jetbrains-mono";
+@import "tailwindcss";
+@import "./scene.css";
+
+@theme {
+  --font-sans: "Sen Variable", sans-serif;
+  --font-mono: "JetBrains Mono Variable", monospace;
+  --color-night: #080b12;
+  --color-panel: #111827;
+  --color-raised: #12304e;
+  --color-line: #263147;
+  --color-ink: #f1f5f9;
+  --color-muted: #94a3b8;
+  --color-accent: #00d9ff;
+  --color-brand: #2563eb;
+  --color-error: #fca5a5;
+}
+
+[data-theme="light"] {
+  --color-night: #f1f5f9;
+  --color-panel: #ffffff;
+  --color-raised: #dbe7ff;
+  --color-line: #cbd5e1;
+  --color-ink: #111827;
+  --color-muted: #475569;
+  --color-accent: #1d4ed8;
+  --color-error: #b91c1c;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+body {
+  background-color: var(--color-night);
+  color: var(--color-ink);
+  overflow-x: clip;
+}
+
+section {
+  scroll-margin-top: 1.5rem;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

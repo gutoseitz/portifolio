@@ -1,45 +1,31 @@
-import type { Project } from "../data/profile";
+import { useRef } from "react";
+import { Link } from "react-router";
+import { useTilt } from "../animations/useTilt";
+import type { Project } from "../types";
+import ProjectImage from "./ProjectImage";
 
 const ProjectCard = ({ project }: { project: Project }) => {
+  const card = useRef<HTMLAnchorElement>(null);
+  useTilt(card);
+
   return (
-    <article className="border-line bg-panel grid overflow-hidden rounded-lg border md:grid-cols-2">
-      {project.image && (
-        <div className="flex min-h-64 items-center justify-center bg-[#161410] p-8">
-          <img src={project.image} alt={`Logo ${project.name}`} />
-        </div>
-      )}
-      <div className="flex flex-col items-start gap-4 p-6 md:p-10">
-        <h2 className="text-2xl font-bold">{project.name}</h2>
-        <p className="text-muted leading-relaxed">{project.description}</p>
-        <p className="text-muted font-mono text-sm">
+    <Link
+      ref={card}
+      to={`/projects/${project.slug}`}
+      className="group border-line bg-panel hover:border-accent flex h-full flex-col overflow-hidden rounded-2xl border transition-colors"
+    >
+      <ProjectImage project={project} className="h-64 md:h-72" />
+      <div className="flex flex-1 flex-col p-6">
+        <h3 className="text-2xl font-bold">{project.name}</h3>
+        <p className="text-muted mt-2 leading-relaxed">{project.summary}</p>
+        <p className="text-accent mt-4 font-mono text-sm">
           {project.technologies.join(", ")}
         </p>
-        {(project.website || project.repository) && (
-          <div className="flex flex-wrap gap-x-6 gap-y-3">
-            {project.website && (
-              <a
-                href={project.website}
-                target="_blank"
-                rel="noreferrer"
-                className="text-accent font-bold underline underline-offset-4"
-              >
-                Ver site
-              </a>
-            )}
-            {project.repository && (
-              <a
-                href={project.repository}
-                target="_blank"
-                rel="noreferrer"
-                className="text-accent font-bold underline underline-offset-4"
-              >
-                Ver código no GitHub
-              </a>
-            )}
-          </div>
-        )}
+        <span className="mt-auto pt-5 font-bold underline-offset-4 group-hover:underline">
+          Ver detalhes
+        </span>
       </div>
-    </article>
+    </Link>
   );
 };
 
