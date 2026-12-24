@@ -68,6 +68,16 @@ const ProjectModal = ({ project, onClose }: Props) => {
                 Abrir o projeto
               </a>
             )}
+            {project.fullVersion && (
+              <a
+                href={project.fullVersion}
+                target="_blank"
+                rel="noreferrer"
+                className="border-line hover:border-accent rounded-lg border px-6 py-3 font-bold"
+              >
+                Abrir versão com servidor
+              </a>
+            )}
             {project.repository && (
               <a
                 href={project.repository}

@@ -13,6 +13,8 @@ export type Project = {
   categories: Category[];
   image: { src: string; width: number; height: number; fit: "cover" | "logo" };
   website?: string;
+  /** Versão com servidor, quando o site principal é uma demonstração. */
+  fullVersion?: string;
   repository?: string;
   note?: string;
 };

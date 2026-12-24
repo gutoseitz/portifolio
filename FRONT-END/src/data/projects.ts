@@ -58,23 +58,31 @@ export const projects: Project[] = [
     slug: "web-delivery",
     name: "Web Delivery",
     summary:
-      "Sistema de pedidos online com loja para o cliente e painel para o dono do estabelecimento.",
+      "Sistema de pedidos online com loja para o cliente, painel para o dono, API própria e banco de dados.",
     problem:
       "Dar a qualquer estabelecimento um canal próprio de pedidos. O exemplo é uma hamburgueria, mas nome, textos, frete e cardápio mudam para outros negócios.",
     features: [
       "Hambúrguer personalizável, com desenho que muda a cada ingrediente",
-      "Carrinho, entrega ou retirada e acompanhamento do pedido",
+      "Pedidos em tempo real entre o cliente e o painel do dono",
       "Cupons com pedido mínimo, validade e regra de primeiro pedido",
       "Painel com os pedidos por etapa, do recebimento à entrega",
-      "Gestão de preços, disponibilidade, cupons e dados da loja",
-      "Testes automáticos das regras de preço, cupom e etapas",
+      "Preços, frete e cupons conferidos no servidor",
+      "Testes automáticos da API em um PostgreSQL de verdade",
     ],
-    technologies: ["React", "TypeScript", "Tailwind CSS", "Zustand"],
-    categories: ["Frontend", "Aplicações Web"],
+    technologies: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+    ],
+    categories: ["Full Stack", "Backend", "Aplicações Web", "Sistemas e APIs"],
     image: { src: webDelivery, width: 1600, height: 1000, fit: "cover" },
     website: "https://gutoseitz.github.io/web-delivery/",
+    fullVersion: "https://web-delivery-mygi.onrender.com/",
     repository: "https://github.com/gutoseitz/web-delivery",
-    note: "Demonstração do front-end: os pedidos ficam só no seu navegador, e o painel do dono abre pelo link Área da loja, no rodapé. A próxima etapa é a API em Node.js com banco de dados.",
+    note: "O primeiro botão abre uma demonstração que grava só no seu navegador, com o painel do dono liberado em Área da loja, no rodapé. A versão com servidor pode levar cerca de um minuto para abrir, porque o servidor gratuito desliga quando fica sem uso.",
   },
 ];
 
