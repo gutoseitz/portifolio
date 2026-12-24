@@ -72,7 +72,9 @@ export const projects: Project[] = [
     technologies: ["React", "TypeScript", "Tailwind CSS", "Zustand"],
     categories: ["Frontend", "Aplicações Web"],
     image: { src: webDelivery, width: 1600, height: 1000, fit: "cover" },
-    note: "Em desenvolvimento: o front-end está pronto e a próxima etapa é a API em Node.js com banco de dados.",
+    website: "https://gutoseitz.github.io/web-delivery/",
+    repository: "https://github.com/gutoseitz/web-delivery",
+    note: "Demonstração do front-end: os pedidos ficam só no seu navegador, e o painel do dono abre pelo link Área da loja, no rodapé. A próxima etapa é a API em Node.js com banco de dados.",
   },
 ];
 
