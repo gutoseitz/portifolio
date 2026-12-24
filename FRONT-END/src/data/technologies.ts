@@ -49,17 +49,17 @@ export const technologyGroups: TechnologyGroup[] = [
       {
         name: "Node.js",
         icon: siNodedotjs,
-        usedIn: "nas APIs do SantaCifra e do Web Delivery",
+        usedIn: "nas APIs do SantaCifra, do SeuDinheiro e do Web Delivery",
       },
       {
         name: "Express",
         icon: siExpress,
-        usedIn: "nas APIs do SantaCifra e do Web Delivery",
+        usedIn: "nas APIs do SantaCifra, do SeuDinheiro e do Web Delivery",
       },
       {
         name: "PostgreSQL",
         icon: siPostgresql,
-        usedIn: "nas APIs do SantaCifra e do Web Delivery",
+        usedIn: "nas APIs do SantaCifra, do SeuDinheiro e do Web Delivery",
       },
     ],
   },

@@ -1,5 +1,6 @@
 import conradWorld from "../assets/conradworld.webp";
 import santaCifra from "../assets/santa-cifra.webp";
+import seuDinheiro from "../assets/seu-dinheiro.webp";
 import webDelivery from "../assets/web-delivery.webp";
 import type { Category, Project } from "../types";
 
@@ -32,6 +33,34 @@ export const projects: Project[] = [
     website: "https://gutoseitz.github.io/santa-cifra/",
     repository: "https://github.com/gutoseitz/santa-cifra",
     note: "O primeiro acesso à conta pode levar cerca de 30 segundos, porque o servidor gratuito desliga quando fica sem uso.",
+  },
+  {
+    slug: "seu-dinheiro",
+    name: "SeuDinheiro",
+    summary:
+      "Controle financeiro para casa e pequenas empresas, com contas compartilhadas e um assistente que lê comprovantes.",
+    problem:
+      "Saber quanto sobra de verdade no mês. O SeuDinheiro junta o que entrou, o que saiu e o que falta pagar, em um espaço que a família ou a equipe usa ao mesmo tempo.",
+    features: [
+      "Valor livre até o fim do mês, já descontadas as contas em aberto",
+      "Contas a pagar que se repetem e viram saída quando são pagas",
+      "Espaços separados para casa e empresa, com convite por link",
+      "Lançamentos em tempo real para todos do mesmo espaço",
+      "Assistente com IA que lê comprovantes e só grava depois da confirmação",
+      "Testes automáticos da API, incluindo a privacidade entre espaços",
+    ],
+    technologies: [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "API da Claude",
+    ],
+    categories: ["Full Stack", "Backend", "Aplicações Web", "Sistemas e APIs"],
+    image: { src: seuDinheiro, width: 1600, height: 1000, fit: "cover" },
+    note: "A imagem usa dados fictícios.",
   },
   {
     slug: "conradworld",
