@@ -1,6 +1,6 @@
-import casaDoHamburguer from "../assets/casa-do-hamburguer.png";
 import conradWorld from "../assets/conradworld.webp";
 import santaCifra from "../assets/santa-cifra.webp";
+import webDelivery from "../assets/web-delivery.webp";
 import type { Category, Project } from "../types";
 
 export const projects: Project[] = [
@@ -55,19 +55,24 @@ export const projects: Project[] = [
     repository: "https://github.com/gutoseitz/conradworld",
   },
   {
-    slug: "casa-do-hamburguer",
-    name: "Casa do Hamburguer",
-    summary: "Front-end de uma hamburgueria, em desenvolvimento.",
+    slug: "web-delivery",
+    name: "Web Delivery",
+    summary:
+      "Sistema de pedidos online com loja para o cliente e painel para o dono do estabelecimento.",
     problem:
-      "Dar a uma hamburgueria uma entrada própria na internet, começando pelo acesso dos clientes.",
+      "Dar a qualquer estabelecimento um canal próprio de pedidos. O exemplo é uma hamburgueria, mas nome, textos, frete e cardápio mudam para outros negócios.",
     features: [
-      "Página de login",
-      "Página de cadastro",
-      "Navegação entre páginas sem recarregar",
+      "Hambúrguer personalizável, com desenho que muda a cada ingrediente",
+      "Carrinho, entrega ou retirada e acompanhamento do pedido",
+      "Cupons com pedido mínimo, validade e regra de primeiro pedido",
+      "Painel com os pedidos por etapa, do recebimento à entrega",
+      "Gestão de preços, disponibilidade, cupons e dados da loja",
+      "Testes automáticos das regras de preço, cupom e etapas",
     ],
-    technologies: ["React", "TypeScript", "Tailwind CSS"],
-    categories: ["Frontend"],
-    image: { src: casaDoHamburguer, width: 100, height: 100, fit: "logo" },
+    technologies: ["React", "TypeScript", "Tailwind CSS", "Zustand"],
+    categories: ["Frontend", "Aplicações Web"],
+    image: { src: webDelivery, width: 1600, height: 1000, fit: "cover" },
+    note: "Em desenvolvimento: o front-end está pronto e a próxima etapa é a API em Node.js com banco de dados.",
   },
 ];
 
