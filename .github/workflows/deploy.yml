@@ -32,9 +32,13 @@ jobs:
           cache-dependency-path: FRONT-END/package-lock.json
       - run: npm ci
       - run: npm run lint
-      - run: npm run build -- --base=/portifolio/
-      # O GitHub Pages abre o 404.html nos links diretos, e o site mostra a página certa.
-      - run: cp dist/index.html dist/404.html
+      - run: npm run build
+      # Os links diretos abrem a mesma página; o 404.html cobre os endereços dos projetos.
+      - run: |
+          mkdir dist/projects dist/contact
+          cp dist/index.html dist/projects/index.html
+          cp dist/index.html dist/contact/index.html
+          cp dist/index.html dist/404.html
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

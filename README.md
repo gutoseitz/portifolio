@@ -1,6 +1,6 @@
 # portifolio
 
-Meu portfólio pessoal, feito com React, TypeScript, Vite e Tailwind CSS.
+Meu portfólio de desenvolvedor, feito com React, TypeScript, Vite, Tailwind CSS e GSAP.
 
 Site: https://gutoseitz.github.io/portifolio/
 
@@ -14,4 +14,11 @@ npm run dev
 
 ## Onde editar
 
-Textos, links, tecnologias e projetos ficam em `FRONT-END/src/data/profile.ts`.
+Tudo fica em `FRONT-END/src/data`:
+
+- `profile.ts`: nome, apresentação e "Sobre mim".
+- `projects.ts`: projetos, categorias e links. As imagens ficam em `src/assets`.
+- `technologies.ts`: tecnologias e, se quiser, o nível de cada uma.
+- `contacts.ts`: e-mail, WhatsApp, GitHub e LinkedIn.
+
+As cores e o tema claro ficam em `FRONT-END/src/styles/index.css`.
