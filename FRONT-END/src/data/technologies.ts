@@ -46,12 +46,20 @@ export const technologyGroups: TechnologyGroup[] = [
   {
     name: "Backend e dados",
     technologies: [
-      { name: "Node.js", icon: siNodedotjs, usedIn: "na API do SantaCifra" },
-      { name: "Express", icon: siExpress, usedIn: "na API do SantaCifra" },
+      {
+        name: "Node.js",
+        icon: siNodedotjs,
+        usedIn: "nas APIs do SantaCifra e do Web Delivery",
+      },
+      {
+        name: "Express",
+        icon: siExpress,
+        usedIn: "nas APIs do SantaCifra e do Web Delivery",
+      },
       {
         name: "PostgreSQL",
         icon: siPostgresql,
-        usedIn: "na API do SantaCifra",
+        usedIn: "nas APIs do SantaCifra e do Web Delivery",
       },
     ],
   },
