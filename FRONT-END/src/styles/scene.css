@@ -51,6 +51,109 @@
   mask-image: linear-gradient(#000 70%, transparent 95%);
 }
 
+/* Mapa da stack: a linha se desenha da tecnologia até o projeto. */
+.stack-node {
+  position: relative;
+  cursor: pointer;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: var(--color-panel);
+  color: var(--color-muted);
+  transition:
+    border-color 0.2s,
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.stack-lit {
+  border-color: var(--color-accent);
+  background: var(--color-raised);
+  color: var(--color-ink);
+}
+
+.stack-line {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 1.5;
+  stroke-dasharray: 1;
+  animation: draw 0.5s ease-out;
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Partes do sistema, nos detalhes do projeto. */
+.flow {
+  display: grid;
+  gap: 28px;
+}
+
+.flow-step {
+  position: relative;
+  padding: 16px;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  transition:
+    border-color 0.3s,
+    background-color 0.3s;
+}
+
+.flow-active {
+  border-color: var(--color-accent);
+  background: var(--color-raised);
+}
+
+.flow-step:not(:last-child)::before,
+.flow-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 28px;
+  width: 2px;
+  height: 28px;
+  background: var(--color-line);
+}
+
+.flow-step:not(:last-child)::after {
+  background: var(--color-accent);
+  transform: scaleY(0);
+  transform-origin: top;
+}
+
+.flow-done:not(:last-child)::after {
+  transform: none;
+  transition: transform 0.4s ease-out;
+}
+
+@media (min-width: 768px) {
+  .flow {
+    grid-template-columns: repeat(var(--steps), 1fr);
+  }
+
+  .flow-step:not(:last-child)::before,
+  .flow-step:not(:last-child)::after {
+    top: 32px;
+    left: 100%;
+    width: 28px;
+    height: 2px;
+  }
+
+  .flow-step:not(:last-child)::after {
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+
+  .flow-done:not(:last-child)::after {
+    transform: none;
+  }
+}
+
 /* A resposta do terminal aparece como se fosse digitada. */
 .typed {
   animation: typed 0.45s steps(28) backwards;
