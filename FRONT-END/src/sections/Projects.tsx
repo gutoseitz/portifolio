@@ -1,5 +1,6 @@
-import { useState } from "react";
-import ProjectCard from "../components/ProjectCard";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useEffect, useState } from "react";
+import ProjectFeature from "../components/ProjectFeature";
 import Section from "../components/Section";
 import { categories, projects } from "../data/projects";
 import type { Category } from "../types";
@@ -10,6 +11,9 @@ const Projects = () => {
     filter === "Todos"
       ? projects
       : projects.filter((project) => project.categories.includes(filter));
+
+  // A página muda de altura com o filtro: as animações de baixo precisam da posição nova.
+  useEffect(() => ScrollTrigger.refresh(), [filter]);
 
   return (
     <Section id="projetos" title="Projetos que saíram do papel">
@@ -30,18 +34,10 @@ const Projects = () => {
           </button>
         ))}
       </div>
-      <ul className="grid gap-5 md:grid-cols-6">
+      <ul className="space-y-16 md:space-y-28">
         {shown.map((project, index) => (
-          <li
-            key={project.slug}
-            data-reveal
-            className={
-              shown.length % 2 === 1 && index === shown.length - 1
-                ? "md:col-span-6"
-                : "md:col-span-3"
-            }
-          >
-            <ProjectCard project={project} />
+          <li key={project.slug} data-reveal>
+            <ProjectFeature project={project} reversed={index % 2 === 1} />
           </li>
         ))}
       </ul>

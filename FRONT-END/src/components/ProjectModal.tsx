@@ -1,6 +1,7 @@
 import { X } from "lucide-react";
 import { useLayoutEffect, useRef } from "react";
 import type { Project } from "../types";
+import ArchitectureFlow from "./ArchitectureFlow";
 import ProjectImage from "./ProjectImage";
 
 type Props = { project: Project; onClose: () => void };
@@ -55,6 +56,7 @@ const ProjectModal = ({ project, onClose }: Props) => {
             </ul>
           </div>
         </div>
+        <ArchitectureFlow steps={project.architecture} />
         {project.note && <p className="text-muted mt-8">{project.note}</p>}
         {(project.website || project.repository) && (
           <div className="mt-8 flex flex-wrap gap-3">

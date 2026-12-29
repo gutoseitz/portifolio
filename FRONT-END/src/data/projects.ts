@@ -2,6 +2,9 @@ import conradWorld from "../assets/conradworld.webp";
 import santaCifra from "../assets/santa-cifra.webp";
 import seuDinheiro from "../assets/seu-dinheiro.webp";
 import webDelivery from "../assets/web-delivery.webp";
+import conradWorldVideo from "../assets/videos/conradworld.mp4";
+import santaCifraVideo from "../assets/videos/santa-cifra.mp4";
+import webDeliveryVideo from "../assets/videos/web-delivery.mp4";
 import type { Category, Project } from "../types";
 
 export const projects: Project[] = [
@@ -30,6 +33,24 @@ export const projects: Project[] = [
     ],
     categories: ["Full Stack", "Backend", "Aplicações Web", "Sistemas e APIs"],
     image: { src: santaCifra, width: 1200, height: 750, fit: "cover" },
+    video: santaCifraVideo,
+    architecture: [
+      {
+        name: "Tela",
+        technology: "React, na Cloudflare",
+        text: "Pede a cifra da música e troca o tom no próprio navegador.",
+      },
+      {
+        name: "API",
+        technology: "Express, no Render",
+        text: "Confere a sessão, os dados enviados e o limite de tentativas.",
+      },
+      {
+        name: "Banco",
+        technology: "PostgreSQL, no Neon",
+        text: "Guarda contas, listas e cifras, e devolve só o que a pessoa pode ver.",
+      },
+    ],
     website: "https://santacifra.pages.dev/",
     repository: "https://github.com/gutoseitz/santa-cifra",
     note: "O primeiro acesso à conta pode levar cerca de 30 segundos, porque o servidor gratuito desliga quando fica sem uso.",
@@ -60,6 +81,28 @@ export const projects: Project[] = [
     ],
     categories: ["Full Stack", "Backend", "Aplicações Web", "Sistemas e APIs"],
     image: { src: seuDinheiro, width: 1600, height: 1000, fit: "cover" },
+    architecture: [
+      {
+        name: "Tela",
+        technology: "React",
+        text: "Envia o comprovante ou uma frase como “gastei 45 no mercado”.",
+      },
+      {
+        name: "API",
+        technology: "Express",
+        text: "Confere a quem pertence o espaço e controla o limite diário de uso.",
+      },
+      {
+        name: "Assistente",
+        technology: "API da Claude",
+        text: "Lê o comprovante e sugere o lançamento, sem gravar nada.",
+      },
+      {
+        name: "Banco",
+        technology: "PostgreSQL",
+        text: "Só recebe o lançamento depois que a pessoa confirma.",
+      },
+    ],
     note: "A imagem usa dados fictícios.",
   },
   {
@@ -80,6 +123,29 @@ export const projects: Project[] = [
     technologies: ["JavaScript", "Three.js", "PWA"],
     categories: ["Frontend", "Aplicações Web"],
     image: { src: conradWorld, width: 808, height: 505, fit: "cover" },
+    video: conradWorldVideo,
+    architecture: [
+      {
+        name: "Controles",
+        technology: "Teclado, mouse ou toque",
+        text: "Transformam cada comando em movimento do personagem.",
+      },
+      {
+        name: "Regras do jogo",
+        technology: "JavaScript",
+        text: "Calculam missões, vida, fome, construções e bichos.",
+      },
+      {
+        name: "Mundo 3D",
+        technology: "Three.js",
+        text: "Desenha a ilha, a luz e as sombras a cada quadro.",
+      },
+      {
+        name: "Progresso",
+        technology: "Navegador",
+        text: "Fica salvo no aparelho, sem precisar de conta.",
+      },
+    ],
     website: "https://gutoseitz.github.io/conradworld/",
     repository: "https://github.com/gutoseitz/conradworld",
   },
@@ -108,6 +174,29 @@ export const projects: Project[] = [
     ],
     categories: ["Full Stack", "Backend", "Aplicações Web", "Sistemas e APIs"],
     image: { src: webDelivery, width: 1600, height: 1000, fit: "cover" },
+    video: webDeliveryVideo,
+    architecture: [
+      {
+        name: "Loja",
+        technology: "React",
+        text: "O cliente monta o pedido e envia só as escolhas.",
+      },
+      {
+        name: "API",
+        technology: "Express",
+        text: "Recalcula preço, frete e cupom, sem confiar nos valores da tela.",
+      },
+      {
+        name: "Banco",
+        technology: "PostgreSQL",
+        text: "Grava o pedido e a etapa em que ele está.",
+      },
+      {
+        name: "Painel do dono",
+        technology: "Server-Sent Events",
+        text: "Recebe o aviso e mostra o pedido novo na hora.",
+      },
+    ],
     website: "https://gutoseitz.github.io/web-delivery/",
     fullVersion: "https://web-delivery-mygi.onrender.com/",
     repository: "https://github.com/gutoseitz/web-delivery",
