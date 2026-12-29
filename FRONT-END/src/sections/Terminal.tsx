@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
+import { useNavigate } from "react-router";
 import Section from "../components/Section";
 import type { TerminalLine } from "../types";
-import { commandNames, runCommand } from "../utils/terminal";
+import { commandNames, completeCommand, runCommand } from "../utils/terminal";
 
 type Entry = { id: number; command: string; lines: TerminalLine[] };
 
@@ -13,6 +14,7 @@ const Terminal = () => {
   const [history, setHistory] = useState<string[]>([]);
   const [position, setPosition] = useState(0);
   const screen = useRef<HTMLDivElement>(null);
+  const navigate = useNavigate();
 
   useEffect(() => {
     screen.current!.scrollTop = screen.current!.scrollHeight;
@@ -27,11 +29,22 @@ const Terminal = () => {
     if (name === "clear") return setEntries([]);
     setEntries([
       ...entries,
-      { id: history.length + 1, command: name, lines: runCommand(name) },
+      {
+        id: history.length + 1,
+        command: name,
+        lines: runCommand(name, navigate),
+      },
     ]);
   }
 
-  function browseHistory(event: React.KeyboardEvent) {
+  function handleKeys(event: React.KeyboardEvent) {
+    // Tab só completa quando há o que completar; senão, segue para o próximo campo.
+    if (event.key === "Tab" && !event.shiftKey) {
+      const completed = completeCommand(command);
+      if (completed === command) return;
+      event.preventDefault();
+      return setCommand(completed);
+    }
     const step = { ArrowUp: -1, ArrowDown: 1 }[event.key];
     if (!step) return;
     event.preventDefault();
@@ -82,7 +95,9 @@ const Terminal = () => {
                       {line.text}
                     </a>
                   ) : (
-                    <span className="min-w-0">{line.text}</span>
+                    <span className="min-w-0 whitespace-pre-wrap">
+                      {line.text}
+                    </span>
                   )}
                 </p>
               ))}
@@ -104,8 +119,8 @@ const Terminal = () => {
             id="command"
             value={command}
             onChange={(event) => setCommand(event.target.value)}
-            onKeyDown={browseHistory}
-            placeholder="digite help"
+            onKeyDown={handleKeys}
+            placeholder="digite help ou use Tab para completar"
             autoComplete="off"
             autoCapitalize="none"
             spellCheck={false}
