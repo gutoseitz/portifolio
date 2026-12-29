@@ -8,6 +8,7 @@ import ProjectModal from "../components/ProjectModal";
 import { projects } from "../data/projects";
 import About from "../sections/About";
 import Contact from "../sections/Contact";
+import GitHubActivity from "../sections/GitHubActivity";
 import Hero from "../sections/Hero";
 import Projects from "../sections/Projects";
 import Stack from "../sections/Stack";
@@ -42,6 +43,7 @@ const Home = () => {
         <About />
         <Stack />
         <Projects />
+        <GitHubActivity />
         <Terminal />
         <Contact />
       </main>
