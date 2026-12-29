@@ -1,4 +1,5 @@
 import {
+  siClaude,
   siCss,
   siExpress,
   siGit,
@@ -16,59 +17,53 @@ import {
 } from "simple-icons";
 import type { TechnologyGroup } from "../types";
 
+const fullStack = ["santa-cifra", "seu-dinheiro", "web-delivery"];
+
 // Para mostrar o nível, preencha "level" com um dos valores de Level, em types/index.ts.
 export const technologyGroups: TechnologyGroup[] = [
   {
     name: "Frontend",
     technologies: [
-      { name: "React", icon: siReact, usedIn: "no SantaCifra e neste site" },
+      { name: "React", icon: siReact, usedIn: fullStack, usedHere: true },
       {
         name: "TypeScript",
         icon: siTypescript,
-        usedIn: "no SantaCifra e neste site",
+        usedIn: fullStack,
+        usedHere: true,
       },
-      { name: "JavaScript", icon: siJavascript, usedIn: "no ConradWorld" },
-      { name: "HTML5", icon: siHtml5, usedIn: "em todos os projetos" },
-      { name: "CSS3", icon: siCss, usedIn: "em todos os projetos" },
+      { name: "JavaScript", icon: siJavascript, usedIn: ["conradworld"] },
+      { name: "HTML5", icon: siHtml5, usedIn: "all", usedHere: true },
+      { name: "CSS3", icon: siCss, usedIn: "all", usedHere: true },
       {
         name: "Tailwind CSS",
         icon: siTailwindcss,
-        usedIn: "no SantaCifra e neste site",
+        usedIn: fullStack,
+        usedHere: true,
       },
       {
         name: "React Router",
         icon: siReactrouter,
-        usedIn: "no SantaCifra e neste site",
+        usedIn: fullStack,
+        usedHere: true,
       },
-      { name: "Three.js", icon: siThreedotjs, usedIn: "no ConradWorld" },
+      { name: "Three.js", icon: siThreedotjs, usedIn: ["conradworld"] },
     ],
   },
   {
-    name: "Backend e dados",
+    name: "Backend, dados e IA",
     technologies: [
-      {
-        name: "Node.js",
-        icon: siNodedotjs,
-        usedIn: "nas APIs do SantaCifra, do SeuDinheiro e do Web Delivery",
-      },
-      {
-        name: "Express",
-        icon: siExpress,
-        usedIn: "nas APIs do SantaCifra, do SeuDinheiro e do Web Delivery",
-      },
-      {
-        name: "PostgreSQL",
-        icon: siPostgresql,
-        usedIn: "nas APIs do SantaCifra, do SeuDinheiro e do Web Delivery",
-      },
+      { name: "Node.js", icon: siNodedotjs, usedIn: fullStack },
+      { name: "Express", icon: siExpress, usedIn: fullStack },
+      { name: "PostgreSQL", icon: siPostgresql, usedIn: fullStack },
+      { name: "API da Claude", icon: siClaude, usedIn: ["seu-dinheiro"] },
     ],
   },
   {
     name: "Ferramentas",
     technologies: [
-      { name: "Git", icon: siGit, usedIn: "em todos os projetos" },
-      { name: "GitHub", icon: siGithub, usedIn: "em todos os projetos" },
-      { name: "Vite", icon: siVite, usedIn: "no SantaCifra e neste site" },
+      { name: "Git", icon: siGit, usedIn: "all", usedHere: true },
+      { name: "GitHub", icon: siGithub, usedIn: "all", usedHere: true },
+      { name: "Vite", icon: siVite, usedIn: fullStack, usedHere: true },
     ],
   },
 ];
