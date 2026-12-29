@@ -30,7 +30,7 @@ export const projects: Project[] = [
     ],
     categories: ["Full Stack", "Backend", "Aplicações Web", "Sistemas e APIs"],
     image: { src: santaCifra, width: 1200, height: 750, fit: "cover" },
-    website: "https://gutoseitz.github.io/santa-cifra/",
+    website: "https://santacifra.pages.dev/",
     repository: "https://github.com/gutoseitz/santa-cifra",
     note: "O primeiro acesso à conta pode levar cerca de 30 segundos, porque o servidor gratuito desliga quando fica sem uso.",
   },
