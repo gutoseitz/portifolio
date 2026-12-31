@@ -1,24 +1,26 @@
 import conradWorld from "../assets/conradworld.webp";
-import santaCifra from "../assets/santa-cifra.webp";
 import seuDinheiro from "../assets/seu-dinheiro.webp";
+import tomDaMissa from "../assets/tom-da-missa.webp";
 import webDelivery from "../assets/web-delivery.webp";
 import conradWorldVideo from "../assets/videos/conradworld.mp4";
-import santaCifraVideo from "../assets/videos/santa-cifra.mp4";
+import tomDaMissaVideo from "../assets/videos/tom-da-missa.mp4";
 import webDeliveryVideo from "../assets/videos/web-delivery.mp4";
 import type { Category, Project } from "../types";
 
 export const projects: Project[] = [
   {
-    slug: "santa-cifra",
-    name: "SantaCifra",
+    slug: "tom-da-missa",
+    name: "Tom da Missa",
     summary:
-      "Cifras de músicas católicas, com API própria, contas de usuário e banco de dados.",
+      "Cifras de músicas católicas para cada dia do calendário litúrgico, com API própria, contas de usuário e banco de dados.",
     problem:
-      "Quem toca na missa precisa reunir cifras, leituras e cantos de vários lugares. O SantaCifra junta tudo pelo calendário litúrgico do Brasil.",
+      "Quem toca na missa precisa reunir cifras, leituras e cantos de vários lugares. O Tom da Missa junta tudo pelo calendário litúrgico do Brasil.",
     features: [
       "Troca de tom e desenho dos acordes gerados a partir do texto da cifra",
-      "Calendário litúrgico com as leituras e os cantos de cada dia",
-      "Contas de usuário, listas de músicas e recuperação de senha por e-mail",
+      "Calendário litúrgico com as leituras e sugestões de cantos para cada momento da missa",
+      "Salmo do dia com cifra própria",
+      "Busca por música, autor ou trecho da letra",
+      "Listas de músicas que os amigos abrem por um link de convite",
       "Envio de cifras com revisão antes de publicar",
       "Afinador de violão pelo microfone, sem enviar o som para fora do aparelho",
     ],
@@ -37,8 +39,8 @@ export const projects: Project[] = [
       "PostgreSQL",
     ],
     categories: ["Full Stack", "Backend", "Aplicações Web", "Sistemas e APIs"],
-    image: { src: santaCifra, width: 1200, height: 750, fit: "cover" },
-    video: santaCifraVideo,
+    image: { src: tomDaMissa, width: 1600, height: 1000, fit: "cover" },
+    video: tomDaMissaVideo,
     architecture: [
       {
         name: "Tela",
@@ -123,16 +125,17 @@ export const projects: Project[] = [
     problem:
       "Levar um jogo 3D completo para qualquer aparelho com navegador, sem loja de aplicativos e sem baixar um instalador.",
     features: [
-      "Ilha com cidade, praia, moradores e bichos para explorar",
-      "Modo sobrevivência com 11 missões, vida, fome, dia e noite",
-      "Construção de casas prontas ou peça por peça",
-      "7 monstrinhos originais para capturar",
+      "Gráficos com texturas, reflexos, grama 3D e água, em três níveis para rodar também no celular",
+      "Ilha com cidade, praia, lagos, vulcão, moradores e bichos para explorar",
+      "Modo sobrevivência com 12 missões, dia e noite e um chefe final",
+      "20 monstrinhos originais para capturar, treinar e usar nas lutas",
+      "Quatro personagens, equipamentos, mercado e construção de casas",
       "Controles por teclado e mouse ou por toque",
       "Progresso salvo no próprio navegador",
     ],
     technologies: ["JavaScript", "Three.js", "PWA"],
     categories: ["Frontend", "Aplicações Web"],
-    image: { src: conradWorld, width: 808, height: 505, fit: "cover" },
+    image: { src: conradWorld, width: 1600, height: 1000, fit: "cover" },
     video: conradWorldVideo,
     architecture: [
       {
@@ -143,12 +146,12 @@ export const projects: Project[] = [
       {
         name: "Regras do jogo",
         technology: "JavaScript",
-        text: "Calculam missões, vida, fome, construções e bichos.",
+        text: "Calculam missões, lutas, vida, fome, construções e bichos.",
       },
       {
         name: "Mundo 3D",
         technology: "Three.js",
-        text: "Desenha a ilha, a luz e as sombras a cada quadro.",
+        text: "Desenha a ilha, a grama, a água, os reflexos e as sombras a cada quadro.",
       },
       {
         name: "Progresso",

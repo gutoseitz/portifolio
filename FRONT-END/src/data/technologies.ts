@@ -17,7 +17,7 @@ import {
 } from "simple-icons";
 import type { TechnologyGroup } from "../types";
 
-const fullStack = ["santa-cifra", "seu-dinheiro", "web-delivery"];
+const fullStack = ["tom-da-missa", "seu-dinheiro", "web-delivery"];
 
 // Para mostrar o nível, preencha "level" com um dos valores de Level, em types/index.ts.
 export const technologyGroups: TechnologyGroup[] = [
