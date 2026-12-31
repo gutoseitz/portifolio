@@ -1,4 +1,4 @@
-import { X } from "lucide-react";
+import { ShieldCheck, X } from "lucide-react";
 import { useLayoutEffect, useRef } from "react";
 import type { Project } from "../types";
 import ArchitectureFlow from "./ArchitectureFlow";
@@ -57,6 +57,23 @@ const ProjectModal = ({ project, onClose }: Props) => {
           </div>
         </div>
         <ArchitectureFlow steps={project.architecture} />
+        {project.tests && (
+          <div className="mt-8">
+            <h3 className="text-xl font-bold">O que os testes conferem</h3>
+            <ul className="text-muted mt-3 grid gap-3 md:grid-cols-2 md:gap-x-8">
+              {project.tests.map((test) => (
+                <li key={test} className="flex gap-3">
+                  <ShieldCheck
+                    size={20}
+                    aria-hidden="true"
+                    className="text-accent mt-0.5 shrink-0"
+                  />
+                  {test}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         {project.note && <p className="text-muted mt-8">{project.note}</p>}
         {(project.website || project.repository) && (
           <div className="mt-8 flex flex-wrap gap-3">
