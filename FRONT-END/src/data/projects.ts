@@ -21,7 +21,12 @@ export const projects: Project[] = [
       "Contas de usuário, listas de músicas e recuperação de senha por e-mail",
       "Envio de cifras com revisão antes de publicar",
       "Afinador de violão pelo microfone, sem enviar o som para fora do aparelho",
-      "Testes automáticos na API, incluindo privacidade e limite de tentativas",
+    ],
+    tests: [
+      "Cada pessoa só vê e muda as próprias cifras",
+      "Senhas e tokens nunca ficam guardados em texto puro",
+      "O link para trocar a senha vence e só funciona uma vez",
+      "Tentativas repetidas são bloqueadas",
     ],
     technologies: [
       "React",
@@ -68,7 +73,12 @@ export const projects: Project[] = [
       "Espaços separados para casa e empresa, com convite por link",
       "Lançamentos em tempo real para todos do mesmo espaço",
       "Assistente com IA que lê comprovantes e só grava depois da confirmação",
-      "Testes automáticos da API, incluindo a privacidade entre espaços",
+    ],
+    tests: [
+      "Ninguém vê nem muda o espaço dos outros",
+      "A IA não grava nada sem a pessoa confirmar",
+      "O mesmo comprovante de Pix não entra duas vezes",
+      "Trocar a senha desconecta os outros aparelhos",
     ],
     technologies: [
       "React",
@@ -162,7 +172,12 @@ export const projects: Project[] = [
       "Cupons com pedido mínimo, validade e regra de primeiro pedido",
       "Painel com os pedidos por etapa, do recebimento à entrega",
       "Preços, frete e cupons conferidos no servidor",
-      "Testes automáticos da API em um PostgreSQL de verdade",
+    ],
+    tests: [
+      "O servidor recusa pedido com o total adulterado",
+      "Um cliente não vê nem cancela o pedido de outro",
+      "O cupom de primeiro pedido vale uma vez, mesmo com envios simultâneos",
+      "Só o dono entra no painel",
     ],
     technologies: [
       "React",
@@ -179,7 +194,7 @@ export const projects: Project[] = [
       {
         name: "Loja",
         technology: "React",
-        text: "O cliente monta o pedido e envia só as escolhas.",
+        text: "O cliente monta o pedido, vê o total e envia.",
       },
       {
         name: "API",

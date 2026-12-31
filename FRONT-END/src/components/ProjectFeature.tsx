@@ -1,3 +1,4 @@
+import { ShieldCheck } from "lucide-react";
 import { Link } from "react-router";
 import type { Project } from "../types";
 import ProjectMedia from "./ProjectMedia";
@@ -20,6 +21,18 @@ const ProjectFeature = ({ project, reversed }: Props) => {
         <p className="text-accent mt-4 font-mono text-sm leading-relaxed">
           {project.technologies.join(", ")}
         </p>
+        {project.tests && (
+          <p className="mt-5 flex gap-3 leading-relaxed">
+            <ShieldCheck
+              size={22}
+              aria-hidden="true"
+              className="text-accent mt-0.5 shrink-0"
+            />
+            <span>
+              <strong>Com testes automáticos.</strong> {project.tests[0]}.
+            </span>
+          </p>
+        )}
         <div className="mt-7 flex flex-wrap gap-3">
           {project.website && (
             <a

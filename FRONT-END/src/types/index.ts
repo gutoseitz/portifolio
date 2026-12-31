@@ -16,6 +16,8 @@ export type Project = {
   summary: string;
   problem: string;
   features: string[];
+  /** O que os testes automáticos conferem. O primeiro aparece no cartão. */
+  tests?: string[];
   technologies: string[];
   categories: Category[];
   image: { src: string; width: number; height: number; fit: "cover" | "logo" };
