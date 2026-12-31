@@ -3,7 +3,7 @@ export const profile = {
   role: "Full Stack Developer",
   location: "Dourados - MS",
   headline:
-    "Transformando ideias em aplicações digitais. Desenvolvo experiências web modernas, interfaces intuitivas e soluções completas utilizando tecnologias frontend e backend.",
+    "Desenvolvo sistemas web completos. Já criei um site de cifras para a missa, um delivery com pedidos em tempo real e um controle financeiro com IA.",
   specialties: ["React", "TypeScript", "Node.js", "APIs REST", "PostgreSQL"],
   aboutTitle: "Da ideia ao código, da interface ao servidor.",
   about: [
